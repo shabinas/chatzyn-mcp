@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.chatzyn/chatzyn",
+  "title": "Chatzyn",
+  "description": "WhatsApp and Instagram CRM: read and act on your inbox, contacts, templates, flows and broadcasts.",
+  "version": "1.0.2",
+  "websiteUrl": "https://chatzyn.com/developers/mcp",
+  "repository": {
+    "url": "https://github.com/shabinas/chatzyn-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chatzyn.com/api/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://chatzyn.com/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://chatzyn.com/brand/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ]
+}

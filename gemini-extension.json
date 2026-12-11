@@ -1,0 +1,9 @@
+{
+  "name": "chatzyn",
+  "version": "1.0.0",
+  "mcpServers": {
+    "chatzyn": {
+      "httpUrl": "https://chatzyn.com/api/mcp"
+    }
+  }
+}
